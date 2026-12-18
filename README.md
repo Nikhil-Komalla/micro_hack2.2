@@ -4,6 +4,11 @@
 **Author:** Nikhil Komalla (`nxk5431@psu.edu`)  
 **Focus:** Recovering quantitative 3D interatomic interaction laws, forces $F(r) = -\mathrm{d}U/\mathrm{d}r$, and knock-on beam dynamics from a 50-frame 2D HAADF-STEM video of Si-doped graphene, benchmarked directly against **26 converged Quantum ESPRESSO PBE+D3 DFT calculations**.
 
+> [!IMPORTANT]
+> **Project Links (Video & 2-Page Summary)**
+> - **3 Min Video Walkthrough:** [**Please visit this 3 Min video**](https://psu.mediaspace.kaltura.com/media/t/1_8z0n67tt) (`https://psu.mediaspace.kaltura.com/media/t/1_8z0n67tt`)
+> - **Project Summary (2-Page PDF):** [**View 2-Page Project Summary PDF**](https://drive.google.com/file/d/1BnCDQYRw-0C8rjjjGm1BZpcQus1cZgdb/view?usp=drive_link) *(also included locally in [docs/project_summary_2page.pdf](docs/project_summary_2page.pdf))*
+
 ---
 
 ## Quickstart: Test & Evaluate the Force Field
